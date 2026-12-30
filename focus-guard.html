@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>保持专注 · BuildLens</title>
+<link rel="stylesheet" href="focus-guard.css">
+<script defer src="focus-routes.js"></script>
+<script defer src="focus-guard.js"></script>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <img alt="" width="30" height="30" src="art/mark.svg">
+    BuildLens
+  </div>
+  <section>
+    <div id="state" aria-live="polite">专注提醒</div>
+    <h1 id="headline">还记得刚才要做的事吗？</h1>
+    <p id="task" hidden></p>
+    <p id="hint">你可以回到任务，也可以继续浏览。</p>
+    <div class="actions">
+      <a href="index.html" id="resume">回到任务</a>
+      <button id="allow" hidden>临时浏览 5 分钟</button>
+    </div>
+    <p id="error" role="alert" hidden></p>
+  </section>
+  <p id="foot">直接打开搜索结果或具体作品，不会触发此提醒。</p>
+</main>
+</body>
+</html>

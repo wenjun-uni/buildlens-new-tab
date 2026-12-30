@@ -1,0 +1,96 @@
+{
+  "manifest_version": 3,
+  "name": "BuildLens · 新标签页",
+  "version": "1.0.0",
+  "description": "打开新标签页，接着做上次的任务。可选在专注期间提醒你避开四个网站的首页推荐。",
+  "minimum_chrome_version": "102",
+  "permissions": [
+    "storage"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.douyin.com/",
+        "https://www.douyin.com/?*",
+        "https://douyin.com/",
+        "https://douyin.com/?*",
+        "https://www.douyin.com/jingxuan",
+        "https://www.douyin.com/jingxuan?*",
+        "https://www.douyin.com/jingxuan/",
+        "https://www.douyin.com/jingxuan/?*",
+        "https://douyin.com/jingxuan",
+        "https://douyin.com/jingxuan?*",
+        "https://douyin.com/jingxuan/",
+        "https://douyin.com/jingxuan/?*",
+        "https://www.douyin.com/recommend",
+        "https://www.douyin.com/recommend?*",
+        "https://www.douyin.com/recommend/",
+        "https://www.douyin.com/recommend/?*",
+        "https://douyin.com/recommend",
+        "https://douyin.com/recommend?*",
+        "https://douyin.com/recommend/",
+        "https://douyin.com/recommend/?*",
+        "https://www.xiaohongshu.com/",
+        "https://www.xiaohongshu.com/?*",
+        "https://xiaohongshu.com/",
+        "https://xiaohongshu.com/?*",
+        "https://www.xiaohongshu.com/explore",
+        "https://www.xiaohongshu.com/explore?*",
+        "https://www.xiaohongshu.com/explore/",
+        "https://www.xiaohongshu.com/explore/?*",
+        "https://xiaohongshu.com/explore",
+        "https://xiaohongshu.com/explore?*",
+        "https://xiaohongshu.com/explore/",
+        "https://xiaohongshu.com/explore/?*",
+        "https://www.youtube.com/",
+        "https://www.youtube.com/?*",
+        "https://youtube.com/",
+        "https://youtube.com/?*",
+        "https://www.youtube.com/shorts",
+        "https://www.youtube.com/shorts?*",
+        "https://www.youtube.com/shorts/",
+        "https://www.youtube.com/shorts/?*",
+        "https://youtube.com/shorts",
+        "https://youtube.com/shorts?*",
+        "https://youtube.com/shorts/",
+        "https://youtube.com/shorts/?*",
+        "https://www.bilibili.com/",
+        "https://www.bilibili.com/?*",
+        "https://bilibili.com/",
+        "https://bilibili.com/?*"
+      ],
+      "js": [
+        "focus-routes.js",
+        "focus-gate.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "focus-guard.html"
+      ],
+      "matches": [
+        "https://www.douyin.com/*",
+        "https://douyin.com/*",
+        "https://www.xiaohongshu.com/*",
+        "https://xiaohongshu.com/*",
+        "https://www.youtube.com/*",
+        "https://youtube.com/*",
+        "https://www.bilibili.com/*",
+        "https://bilibili.com/*"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "art/mark16.png",
+    "32": "art/mark32.png",
+    "48": "art/mark48.png",
+    "128": "art/mark128.png"
+  }
+}
