@@ -1,6 +1,12 @@
 # BuildLens 新标签页
 
+![BuildLens New Tab](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/buildlens-new-tab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/buildlens-new-tab/)** · [发布版本](https://github.com/wenjun-uni/buildlens-new-tab/releases)
+
 打开浏览器时，先看到上次留下的任务和下一步动作。配合专注计时、案例拆解、收藏和实践记录，把浏览时发现的线索变成自己的小实验。
+
+![BuildLens New Tab · 示例画面](showcase/preview.png)
 
 ## 安装
 
@@ -25,3 +31,11 @@
 ## 验证
 
 使用 Node.js 22 运行 `node tests/focus.cjs`。测试模拟 Chrome 存储和页面跳转，覆盖入口匹配、限时放行、结束专注和异常状态。完整权限流程仍需在 Chrome 中手动检查。
+
+## 相关项目
+
+[BuildLens](https://github.com/wenjun-uni/buildlens-research) · [Learn by Building](https://github.com/wenjun-uni/learn-by-building) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
