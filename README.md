@@ -2,7 +2,7 @@
 
 ![BuildLens New Tab](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/buildlens-new-tab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/buildlens-new-tab/)** · [发布版本](https://github.com/wenjun-uni/buildlens-new-tab/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/buildlens-new-tab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/buildlens-new-tab/)** · [发布版本](https://github.com/wenjun-uni/buildlens-new-tab/releases)
 
 打开浏览器时，先看到上次留下的任务和下一步动作。配合专注计时、案例拆解、收藏和实践记录，把浏览时发现的线索变成自己的小实验。
 

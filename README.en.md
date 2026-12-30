@@ -2,7 +2,7 @@
 
 ![BuildLens New Tab](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/buildlens-new-tab/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/buildlens-new-tab/)** · [Releases](https://github.com/wenjun-uni/buildlens-new-tab/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/buildlens-new-tab/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/buildlens-new-tab/)** · [Releases](https://github.com/wenjun-uni/buildlens-new-tab/releases)
 
 Resume a task when you open a tab. Start a focus timer, save an example and write down one small change you want to try. Optional reminders appear on selected recommendation pages while a focus session is active.
 
